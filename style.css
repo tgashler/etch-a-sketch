@@ -1,0 +1,29 @@
+div {
+    display: flex;
+}
+
+.canvas {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    
+
+}
+
+.canvasRow {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.cell {
+    height: 25px;
+    width: 25px;
+    border: 1px;
+    border-style: solid;
+}
+
+.color {
+    background-color: red;
+}
+
