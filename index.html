@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +8,23 @@
     <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="canvas">
-        
+    <div class="toolbar">
+        <img class="btn editBtn underline" src="assets/edit.svg" width="50px">
+        <img class="btn eraserBtn" src="assets/eraser.svg" width="50px">
+        <div class="colorWrapper">
+            <img class="btn colorBtn" src="assets/color.svg" width="50px">
+            <input type="color" id="colorPicker" value="#FF0000">
+        </div>
+        <input type="range" min="1" max="100" value="50" class="slider" id="resolutionRange">
+        <input type="checkbox" id="gridCheckbox">
+    </div>
+    <div class="canvasWrapper">
+        <div class="canvas">
+
+        </div>
     </div>
 </body>
+
 </html>
